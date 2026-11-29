@@ -2,7 +2,7 @@
 
 App de agenda para uma clínica de arteterapia, feito para quem trabalha lá: dá para ver os profissionais, os clientes de cada um e os atendimentos marcados no calendário.
 
-**Site no ar:** https://SEU_USUARIO.github.io/clinica_agenda/
+**Site no ar:** https://LucasDevTech.github.io/clinica_agenda/
 
 ## O que o app faz
 
