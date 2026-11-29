@@ -2,7 +2,7 @@ import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
 import 'package:sqflite/sqflite.dart';
 import 'package:sqflite_common_ffi_web/sqflite_ffi_web.dart';
-import 'screens/profissionais_screen.dart';
+import 'screens/home_screen.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
@@ -24,7 +24,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       title: 'Clínica Agenda',
       theme: ThemeData(colorSchemeSeed: Colors.teal, useMaterial3: true),
-      home: const ProfissionaisScreen(),
+      home: const HomeScreen(),
     );
   }
 }
