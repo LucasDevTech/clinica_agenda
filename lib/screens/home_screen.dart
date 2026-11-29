@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'calendario_screen.dart';
 import 'clientes_screen.dart';
 import 'profissionais_screen.dart';
 
@@ -16,6 +17,7 @@ class _HomeScreenState extends State<HomeScreen> {
   Widget build(BuildContext context) {
     final telas = <Widget>[
       const _InicioPage(),
+      const CalendarioScreen(),
       const ProfissionaisScreen(),
       const ClientesScreen(),
     ];
@@ -30,6 +32,11 @@ class _HomeScreenState extends State<HomeScreen> {
             icon: Icon(Icons.home_outlined),
             selectedIcon: Icon(Icons.home),
             label: 'Início',
+          ),
+          NavigationDestination(
+            icon: Icon(Icons.calendar_month_outlined),
+            selectedIcon: Icon(Icons.calendar_month),
+            label: 'Calendário',
           ),
           NavigationDestination(
             icon: Icon(Icons.people_outline),
