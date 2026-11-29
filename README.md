@@ -1,17 +1,34 @@
-# clinica_agenda
+# Clínica Agenda
 
-A new Flutter project.
+App de agenda para uma clínica de arteterapia, feito para quem trabalha lá: dá para ver os profissionais, os clientes de cada um e os atendimentos marcados no calendário.
 
-## Getting Started
+**Site no ar:** https://SEU_USUARIO.github.io/clinica_agenda/
 
-This project is a starting point for a Flutter application.
+## O que o app faz
 
-A few resources to get you started if this is your first Flutter project:
+- **Início:** resumo com a data de hoje, contadores e os próximos atendimentos.
+- **Profissionais:** cadastro com área de atuação, disponibilidade e uma cor própria.
+- **Calendário:** agendamentos marcados com a cor do profissional responsável. Ao tocar em um dia, aparece a lista daquele dia.
+- **Clientes:** cadastro com telefone, e-mail e observações, sempre ligado a um profissional.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Como foi feito
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter (Dart)
+- Banco de dados local com SQLite (`sqflite`; na web, `sqflite_common_ffi_web`)
+- Calendário com `table_calendar`
+- Site publicado no GitHub Pages por GitHub Actions
+
+## Banco de dados
+
+O banco é local, então não existe servidor nem login. Os dados ficam no próprio aparelho (ou no navegador, na versão web) e não são compartilhados entre dispositivos (por enquanto).
+
+## Limitações
+
+- A foto do profissional ainda não foi implementada.
+- Os dados não são sincronizados entre aparelhos.
+- A versão para Android ainda não foi testada.
+
+## Autor
+
+LucasDevTech
+Phvicent2026
